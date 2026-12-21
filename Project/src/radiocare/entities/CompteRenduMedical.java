@@ -5,8 +5,8 @@ public class CompteRenduMedical {
     public enum CodeResultat {
         normale, anomalie, urgent
     }
-    private static int compteur = 0;
-    private int idCompteRendu;
+    private static int compteur = 0;//on va creer un attribut static (attribut de classe) pour que chaque nouveau compte rendu incremente de l'id 
+    private int idCompteRendu;//pour qu'il contient la valeur de compteur chaque fois puisque compteur est static 
     private int idRDV;
     private String date;
     private String refOrdonnanceTextuelle;

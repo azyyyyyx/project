@@ -52,7 +52,7 @@ public class FactureMedicaleService {
 		return new double[] {total, assurance, payee, reste};
 		
 	}
-
+		
 	public void supprimerFactureMedicale(int NumFacture) {
 		if(factureMedicaleDAO.rechercherFactureMedicale(NumFacture)!=null) {
 			factureMedicaleDAO.delete(NumFacture);

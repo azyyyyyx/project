@@ -61,10 +61,10 @@ public class PatientCreateUI {
 	        System.out.println("Erreur inattendue : " + ex.getMessage());
 	    } finally {
 	        if (p == null) {
-	            System.out.println("--> [FINALLY] Échec de la création. Patient par défaut initialisé.");
+	            System.out.println("Échec de la création. Patient par défaut initialisé.");
 	            p = new Patient(0, null, null, null, 0, null, 0, 0, null); 
 	        } else {
-	            System.out.println("--> [FINALLY] Patient ajouté avec succès !");
+	            System.out.println("Patient ajouté avec succès !");
 	        }
 	    }
 	    return p;

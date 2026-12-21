@@ -55,9 +55,9 @@ public class PatientUI {
 			System.out.println(e.getLibelle());
 		}
 		System.out.println("montant total  : " + bilan[0]);
-		System.out.println("part assurance : " + bilan[0]);
-		System.out.println("montant payee  : " + bilan[0]);
-		System.out.println("reste          : " + bilan[0]);
+		System.out.println("part assurance : " + bilan[1]);
+		System.out.println("montant payee  : " + bilan[2]);
+		System.out.println("reste          : " + bilan[3]);
 	}
 	
 	
