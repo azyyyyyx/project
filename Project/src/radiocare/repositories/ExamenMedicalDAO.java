@@ -27,14 +27,14 @@ public class ExamenMedicalDAO {
 	public void update(ExamenMedical e) {
 		for(int i =0;i<ExamenMedicals.size();i++) {
 			if(ExamenMedicals.get(i).getIdExamen()==e.getIdExamen()) {
-				ExamenMedicals.set(i, e);
+				ExamenMedicals.set(i,e);
 			}
 		}
 	}
 	
 	public void delete(int id) {
 		int i=0;
-		for(ExamenMedical e : ExamenMedicals) {
+		for(ExamenMedical e:ExamenMedicals) {
 			if(e.getIdExamen()==id) {
 				ExamenMedicals.remove(i);
 			}
