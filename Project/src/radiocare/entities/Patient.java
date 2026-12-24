@@ -4,29 +4,28 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Patient {
-    private int cin;
-    private String nom;
-    private String prenom;
-    private String dateNaissance;
-    private int telephone;
-    private String email;
-    private int numAssurance;
-    private double soldeCompte;
-    private List<Integer> historiqueExamensIDs = new ArrayList<>();
+	private int cin;
+	private String nom;
+	private String prenom;
+	private String dateNaissance;
+	private int telephone;
+	private String email;
+	private int numAssurance;
+	private double soldeCompte;
+	private List<Integer> historiqueExamensIDs = new ArrayList<>();
 
-    public Patient(int cin, String nom, String prenom, String dateNaissance,
-                   int telephone, String email, int numAssurance,
-                   double soldeCompte,List<Integer> historiqueExamensIDs) {
-        this.cin = cin;
-        this.nom = nom;
-        this.prenom = prenom;
-        this.dateNaissance = dateNaissance;
-        this.telephone = telephone;
-        this.email = email;
-        this.numAssurance = numAssurance;
-        this.soldeCompte = soldeCompte;
-        this.historiqueExamensIDs = historiqueExamensIDs;
-    }
+	public Patient(int cin, String nom, String prenom, String dateNaissance, int telephone, String email,
+			int numAssurance, double soldeCompte, List<Integer> historiqueExamensIDs) {
+		this.cin = cin;
+		this.nom = nom;
+		this.prenom = prenom;
+		this.dateNaissance = dateNaissance;
+		this.telephone = telephone;
+		this.email = email;
+		this.numAssurance = numAssurance;
+		this.soldeCompte = soldeCompte;
+		this.historiqueExamensIDs = historiqueExamensIDs;
+	}
 
 	public int getCin() {
 		return cin;
@@ -100,5 +99,4 @@ public class Patient {
 		this.historiqueExamensIDs = historiqueExamensIDs;
 	}
 
-	
 }

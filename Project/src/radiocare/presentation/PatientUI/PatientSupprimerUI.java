@@ -9,7 +9,6 @@ public class PatientSupprimerUI {
 		int CIN = sc.nextInt();
 		sc.close();
 		return CIN;
-		
-		
+
 	}
 }

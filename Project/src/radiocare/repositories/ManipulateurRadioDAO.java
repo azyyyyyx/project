@@ -20,6 +20,7 @@ public class ManipulateurRadioDAO {
 		}
 		return null;
 	}
+
 	public ManipulateurRadio rechercherParCin(int cin) {
 		for (ManipulateurRadio m : manipulateurs) {
 			if (m.getCin() == cin) {
@@ -28,28 +29,32 @@ public class ManipulateurRadioDAO {
 		}
 		return null;
 	}
+
 	public ArrayList<ManipulateurRadio> read() {
 		return new ArrayList<>(manipulateurs);
 	}
+
 	public void update(ManipulateurRadio m) {
-		for (int i=0; i<manipulateurs.size();i++) {
+		for (int i = 0; i < manipulateurs.size(); i++) {
 			if (manipulateurs.get(i).getIdManip() == m.getIdManip()) {
 				manipulateurs.set(i, m);
 				return;
 			}
 		}
 	}
+
 	public void delete(int idManip) {
-		for (int i=0;i <manipulateurs.size();i++ ) {
-			if (manipulateurs.get(i).getIdManip()==idManip) {
+		for (int i = 0; i < manipulateurs.size(); i++) {
+			if (manipulateurs.get(i).getIdManip() == idManip) {
 				manipulateurs.remove(i);
 				return;
 			}
 		}
 	}
+
 	public void changerStatutDispo(int idManip, boolean disponible) {
-		ManipulateurRadio m=rechercherManipulateur(idManip);
-		if (m==null) {
+		ManipulateurRadio m = rechercherManipulateur(idManip);
+		if (m == null) {
 			throw new IllegalArgumentException("Manipulateur n'existe pas");
 		}
 		m.setStatutDispo(disponible);
@@ -57,11 +62,11 @@ public class ManipulateurRadioDAO {
 
 	public boolean aHabilitation(int idManip, Habilitation cible) {
 		ManipulateurRadio m = rechercherManipulateur(idManip);
-		if (m==null||m.getHabilitations()==null||cible==null) {
+		if (m == null || m.getHabilitations() == null || cible == null) {
 			return false;
 		}
 		for (Habilitation h : m.getHabilitations()) {
-			if (h==cible) {
+			if (h == cible) {
 				return true;
 			}
 		}
